@@ -1,6 +1,6 @@
 // ============================================================
 // L02 · Lab ส่วนที่ 1 — OOP ใน Dart (L02/week02_oop.dart)
-// ชื่อ-สกุล: ______________________  รหัสนักศึกษา: ____________
+// ชื่อ-สกุล: นาย ชิษณุพงศ์ เผือกพ่วง  รหัสนักศึกษา: 2413110913
 // ============================================================
 //
 // รันใน terminal ของ VS Code (โฟลเดอร์นอกสุดของ repo):
@@ -64,8 +64,21 @@ void main() {
 // ------------------------------------------------------------
 class Product {
   // TODO ข้อ 1: ประกาศ field ทั้ง 4 ตัว (ใช้ final)
+  final String id;
+  final String name;
+  final double price;
+  final int stock;
 
   // TODO ข้อ 1: เขียน constructor แบบ named parameter
+  Product({
+    required this.id,
+    required this.name,
+    required this.price,
+    this.stock = 0
+  });
+
+  @override
+  String toString() => 'Product($id) $name ${price.toStringAsFixed(2)} บาท';
 
   // ------------------------------------------------------------
   // ข้อ 2 — getter 1 ตัว + method 1 ตัว
